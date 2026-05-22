@@ -1,0 +1,28 @@
+# IDE / editor
+.idea/
+.vscode/
+*.iml
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Dependency managers we don't use yet but may add later
+node_modules/
+vendor/
+composer.lock
+
+# Build artifacts (none yet, but reserve for future)
+dist/
+build/
+*.zip
+
+# Logs
+*.log
+
+# Local PHP / WP test runner caches
+.phpunit.result.cache
+.phpcs-cache

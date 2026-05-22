@@ -1,0 +1,64 @@
+/*
+ * Minimal wrapper styling for the Gramota verification panel.
+ *
+ * The widget itself ships its own CSS (loaded via the configured widget
+ * CSS URL). These styles only handle the panel chrome around it.
+ */
+
+.gramota-checkout-panel {
+	border: 1px solid #d9d9e3;
+	border-radius: 8px;
+	padding: 18px 20px;
+	margin: 16px 0 24px;
+	background: #fafafd;
+}
+
+.gramota-checkout-panel h3 {
+	margin: 0 0 6px;
+	font-size: 1.05em;
+}
+
+.gramota-checkout-panel .description {
+	color: #4a4a55;
+	font-size: 0.92em;
+	margin: 0 0 14px;
+}
+
+#gramota-widget-container {
+	min-height: 240px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.gramota-loading,
+.gramota-error {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	color: #555;
+	font-size: 0.95em;
+}
+
+.gramota-error {
+	color: #a4001a;
+}
+
+.gramota-spinner {
+	width: 16px;
+	height: 16px;
+	border: 2px solid #c8c8d4;
+	border-top-color: #2b5edc;
+	border-radius: 50%;
+	animation: gramota-spin 0.8s linear infinite;
+}
+
+@keyframes gramota-spin {
+	to { transform: rotate(360deg); }
+}
+
+.gramota-warning {
+	color: #946300;
+	font-size: 0.9em;
+	margin-top: 10px;
+}
